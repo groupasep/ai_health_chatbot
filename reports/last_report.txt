@@ -1,0 +1,10 @@
+=== AI Health Report ===
+
+Symptoms: fever
+Possible Diseases: Polio, Whooping Cough, Diphtheria
+Remedies:
+- Medical: Supportive care, Physiotherapy, Ayurvedic herbs | Ayurvedic: 
+- Medical: Azithromycin, Supportive care, Steam inhalation | Ayurvedic: 
+- Medical: Antibiotics, Supportive care, Hydration | Ayurvedic: 
+
+Thank you for using AI Health Assistant!

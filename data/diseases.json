@@ -1,0 +1,339 @@
+{
+  "Common Cold": {
+    "symptoms": ["runny nose", "sneezing", "sore throat", "mild fever"],
+    "medicines": ["Paracetamol", "Antihistamines"],
+    "ayurvedic": ["Tulsi", "Ginger tea"],
+    "advice": "Rest, fluids, consult doctor if severe."
+  },
+  "Fever": {
+    "symptoms": ["high temperature", "chills", "fatigue", "headache"],
+    "medicines": ["Paracetamol"],
+    "ayurvedic": ["Giloy", "Tulsi tea"],
+    "advice": "Stay hydrated and monitor temperature."
+  },
+  "Headache": {
+    "symptoms": ["pain in head", "nausea", "sensitivity to light"],
+    "medicines": ["Paracetamol", "Ibuprofen"],
+    "ayurvedic": ["Peppermint oil", "Brahmi"],
+    "advice": "Rest in quiet environment; consult doctor if persistent."
+  },
+  "Stomach Pain": {
+    "symptoms": ["abdominal pain", "bloating", "nausea"],
+    "medicines": ["Antacids", "Paracetamol"],
+    "ayurvedic": ["Ajwain water", "Ginger tea"],
+    "advice": "Avoid spicy food; consult doctor if severe or persistent."
+  },
+  "Gastroenteritis": {
+    "symptoms": ["diarrhea", "vomiting", "abdominal cramps", "fever"],
+    "medicines": ["ORS", "Zinc supplements"],
+    "ayurvedic": ["Ginger water", "Pomegranate juice"],
+    "advice": "Hydration is essential; medical supervision if severe."
+  },
+  "Urinary Tract Infection": {
+    "symptoms": ["burning urination", "frequent urination", "lower abdominal pain"],
+    "medicines": ["Cefixime", "Nitrofurantoin"],
+    "ayurvedic": ["Cranberry juice", "Punarnava"],
+    "advice": "Complete antibiotic course; maintain hygiene."
+  },
+  "Skin Allergy": {
+    "symptoms": ["rash", "itching", "redness"],
+    "medicines": ["Antihistamines", "Topical steroid creams"],
+    "ayurvedic": ["Aloe vera", "Neem paste"],
+    "advice": "Avoid allergens; consult dermatologist if persistent."
+  },
+  "Acidity (GERD)": {
+    "symptoms": ["burning chest pain", "sour taste", "bloating"],
+    "medicines": ["Antacids", "Proton pump inhibitors"],
+    "ayurvedic": ["Aloe vera juice", "Triphala"],
+    "advice": "Avoid spicy/fatty food; eat small meals."
+  },
+  "Migraine": {
+    "symptoms": ["throbbing headache", "nausea", "sensitivity to light and sound"],
+    "medicines": ["Paracetamol", "Sumatriptan"],
+    "ayurvedic": ["Brahmi", "Lavender oil"],
+    "advice": "Rest in dark room; avoid triggers."
+  },
+  "Sinusitis": {
+    "symptoms": ["facial pain", "nasal congestion", "headache", "fever"],
+    "medicines": ["Amoxicillin", "Nasal decongestants"],
+    "ayurvedic": ["Steam inhalation", "Tulsi"],
+    "advice": "Hydrate and avoid allergens; consult doctor if chronic."
+  },
+  "Athlete's Foot": {
+    "symptoms": ["itching", "redness", "peeling skin between toes"],
+    "medicines": ["Topical antifungal creams"],
+    "ayurvedic": ["Neem oil"],
+    "advice": "Keep feet dry and clean; avoid sharing footwear."
+  },
+  "Ringworm": {
+    "symptoms": ["circular red rash", "itching", "scaly skin"],
+    "medicines": ["Topical antifungal creams"],
+    "ayurvedic": ["Neem paste"],
+    "advice": "Maintain hygiene and avoid sharing towels/clothes."
+  },
+  "Chickenpox": {
+    "symptoms": ["fever", "itchy red rash", "fatigue"],
+    "medicines": ["Paracetamol", "Antihistamines"],
+    "ayurvedic": ["Neem bath", "Tulsi"],
+    "advice": "Isolation until all lesions heal; vaccination prevents disease."
+  },
+  "Conjunctivitis": {
+    "symptoms": ["red eyes", "itching", "discharge", "tearing"],
+    "medicines": ["Antibiotic eye drops"],
+    "ayurvedic": ["Rose water eye wash"],
+    "advice": "Avoid touching eyes; maintain eye hygiene."
+  },
+  "Otitis Media": {
+    "symptoms": ["ear pain", "fever", "hearing loss"],
+    "medicines": ["Amoxicillin"],
+    "ayurvedic": ["Garlic oil drops"],
+    "advice": "Consult ENT; complete antibiotics if prescribed."
+  },
+  "Dental Caries": {
+    "symptoms": ["tooth pain", "sensitivity", "cavities"],
+    "medicines": ["Painkillers", "Fluoride toothpaste"],
+    "ayurvedic": ["Clove oil", "Neem"],
+    "advice": "Maintain oral hygiene; visit dentist regularly."
+  },
+  "Gingivitis": {
+    "symptoms": ["swollen gums", "bleeding gums", "bad breath"],
+    "medicines": ["Antiseptic mouthwash", "Painkillers"],
+    "ayurvedic": ["Neem sticks", "Clove"],
+    "advice": "Regular brushing and dental check-up."
+  },
+  "Obesity": {
+    "symptoms": ["excess body weight", "fatigue", "breathlessness"],
+    "medicines": ["Lifestyle modification", "Diet plan"],
+    "ayurvedic": ["Triphala", "Guggul"],
+    "advice": "Exercise, balanced diet, monitor BMI."
+  },
+  "Hyperthyroidism": {
+    "symptoms": ["weight loss", "rapid heartbeat", "nervousness"],
+    "medicines": ["Methimazole", "Propylthiouracil"],
+    "ayurvedic": ["Kanchanar guggul"],
+    "advice": "Regular thyroid monitoring required."
+  },
+  "Hypothyroidism": {
+    "symptoms": ["weight gain", "fatigue", "cold intolerance"],
+    "medicines": ["Levothyroxine"],
+    "ayurvedic": ["Ashwagandha"],
+    "advice": "Regular thyroid function tests and medication."
+  },
+  "Polycystic Ovary Syndrome": {
+    "symptoms": ["irregular periods", "weight gain", "acne", "excess hair growth"],
+    "medicines": ["Metformin", "Oral contraceptives"],
+    "ayurvedic": ["Shatavari", "Fenugreek"],
+    "advice": "Lifestyle modification and medical supervision."
+  },
+  "Urinary Stone": {
+    "symptoms": ["severe flank pain", "blood in urine", "nausea"],
+    "medicines": ["Painkillers", "Hydration therapy"],
+    "ayurvedic": ["Gokshura", "Coconut water"],
+    "advice": "Consult urologist; maintain hydration."
+  },
+  "Gout": {
+    "symptoms": ["joint pain", "redness", "swelling", "stiffness"],
+    "medicines": ["Allopurinol", "NSAIDs"],
+    "ayurvedic": ["Triphala", "Guduchi"],
+    "advice": "Diet modification; avoid purine-rich foods."
+  },
+  "Osteoarthritis": {
+    "symptoms": ["joint pain", "stiffness", "limited mobility"],
+    "medicines": ["NSAIDs", "Physiotherapy"],
+    "ayurvedic": ["Ashwagandha", "Guggul"],
+    "advice": "Maintain healthy weight and joint exercises."
+  },
+  "Rheumatoid Arthritis": {
+    "symptoms": ["joint pain", "swelling", "morning stiffness"],
+    "medicines": ["Methotrexate", "NSAIDs"],
+    "ayurvedic": ["Ashwagandha", "Guggul"],
+    "advice": "Regular monitoring and physiotherapy recommended."
+  },
+  "Psoriasis": {
+    "symptoms": ["red scaly patches", "itching", "dry skin"],
+    "medicines": ["Topical corticosteroids", "Methotrexate in severe cases"],
+    "ayurvedic": ["Aloe vera", "Neem"],
+    "advice": "Avoid triggers; dermatology consultation advised."
+  },
+  "Eczema (Atopic Dermatitis)": {
+    "symptoms": ["itchy skin", "red patches", "dry skin"],
+    "medicines": ["Topical corticosteroids", "Moisturizers"],
+    "ayurvedic": ["Neem paste", "Coconut oil"],
+    "advice": "Avoid irritants; maintain skin hydration."
+  },
+  "Cough": {
+    "symptoms": ["throat irritation", "sputum", "dry cough"],
+    "medicines": ["Dextromethorphan", "Guaifenesin"],
+    "ayurvedic": ["Honey with warm water", "Tulsi tea"],
+    "advice": "Stay hydrated; see doctor if persistent."
+  },
+  "Back Pain": {
+    "symptoms": ["lower back pain", "stiffness", "limited mobility"],
+    "medicines": ["NSAIDs", "Muscle relaxants"],
+    "ayurvedic": ["Ashwagandha", "Yoga"],
+    "advice": "Exercise, posture correction, physiotherapy recommended."
+  },
+  "Sprain/Strain": {
+    "symptoms": ["pain", "swelling", "limited movement"],
+    "medicines": ["NSAIDs", "Rest and ice therapy"],
+    "ayurvedic": ["Arnica", "Castor oil"],
+    "advice": "Rest, elevation, and physiotherapy advised."
+  },
+  "Ear Infection (Otitis Externa)": {
+    "symptoms": ["ear pain", "itching", "discharge"],
+    "medicines": ["Topical antibiotics", "Painkillers"],
+    "ayurvedic": ["Garlic oil drops"],
+    "advice": "Keep ears dry; consult ENT if severe."
+  },
+  "Cold Sores (Herpes Simplex)": {
+    "symptoms": ["blisters on lips", "pain", "itching"],
+    "medicines": ["Acyclovir topical or oral"],
+    "ayurvedic": ["Aloe vera gel"],
+    "advice": "Avoid touching lesions; maintain hygiene."
+  },
+  "Malaria": {
+    "symptoms": ["fever", "chills", "sweating", "headache"],
+    "medicines": ["Chloroquine", "Artemisinin-based therapy (ACT)"],
+    "ayurvedic": ["Neem", "Giloy"],
+    "advice": "NVBDCP testing and treatment required."
+  },
+  "Dengue": {
+    "symptoms": ["high fever", "joint pain", "rash", "bleeding"],
+    "medicines": ["Paracetamol"],
+    "ayurvedic": ["Papaya leaf extract"],
+    "advice": "Avoid NSAIDs, platelet monitoring needed."
+  },
+  "Chikungunya": {
+    "symptoms": ["fever", "severe joint pain", "fatigue"],
+    "medicines": ["Paracetamol"],
+    "ayurvedic": ["Giloy"],
+    "advice": "Rest and hydration advised."
+  },
+  "COVID-19": {
+    "symptoms": ["fever", "dry cough", "loss of smell", "breathing difficulty"],
+    "medicines": ["Paracetamol", "Antivirals as prescribed"],
+    "ayurvedic": ["Giloy", "Tulsi"],
+    "advice": "Follow MoHFW COVID protocol."
+  },
+  "Influenza": {
+    "symptoms": ["fever", "cough", "body ache", "fatigue"],
+    "medicines": ["Oseltamivir"],
+    "ayurvedic": ["Ginger tea"],
+    "advice": "Isolation and rest recommended."
+  },
+  "Typhoid": {
+    "symptoms": ["high fever", "abdominal pain", "weakness"],
+    "medicines": ["Azithromycin", "Cefixime"],
+    "ayurvedic": ["Neem", "Turmeric milk"],
+    "advice": "Complete antibiotic course mandatory."
+  },
+  "Hepatitis A": {
+    "symptoms": ["jaundice", "nausea", "fatigue"],
+    "medicines": ["Supportive care"],
+    "ayurvedic": ["Amla"],
+    "advice": "Rest and hydration essential."
+  },
+  "Hepatitis B": {
+    "symptoms": ["jaundice", "abdominal pain", "fatigue"],
+    "medicines": ["Tenofovir", "Entecavir"],
+    "ayurvedic": ["Bhumyamalaki"],
+    "advice": "Vaccination and long-term monitoring required."
+  },
+  "HIV/AIDS": {
+    "symptoms": ["weight loss", "fever", "recurrent infections"],
+    "medicines": ["ART regimen"],
+    "ayurvedic": ["Ashwagandha"],
+    "advice": "Free ART available under NACO."
+  },
+  "Diabetes Mellitus": {
+    "symptoms": ["excess thirst", "frequent urination", "fatigue"],
+    "medicines": ["Metformin", "Insulin"],
+    "ayurvedic": ["Fenugreek", "Bitter gourd"],
+    "advice": "Lifestyle control and monitoring required."
+  },
+  "Hypertension": {
+    "symptoms": ["headache", "dizziness", "often asymptomatic"],
+    "medicines": ["Amlodipine", "Losartan"],
+    "ayurvedic": ["Arjuna"],
+    "advice": "Low salt diet and regular BP checks."
+  },
+  "Ischemic Heart Disease": {
+    "symptoms": ["chest pain", "shortness of breath"],
+    "medicines": ["Aspirin", "Statins", "Beta blockers"],
+    "ayurvedic": ["Arjuna bark"],
+    "advice": "Emergency care for chest pain."
+  },
+  "Stroke": {
+    "symptoms": ["face drooping", "speech difficulty", "limb weakness"],
+    "medicines": ["Antiplatelets", "Thrombolytics"],
+    "ayurvedic": ["Brahmi"],
+    "advice": "Golden hour emergency treatment."
+  },
+  "Asthma": {
+    "symptoms": ["wheezing", "breathlessness", "chest tightness"],
+    "medicines": ["Salbutamol", "Inhaled corticosteroids"],
+    "ayurvedic": ["Vasa"],
+    "advice": "Avoid triggers, use inhaler regularly."
+  },
+  "Chronic Kidney Disease": {
+    "symptoms": ["swelling", "fatigue", "reduced urine output"],
+    "medicines": ["ACE inhibitors", "Diuretics"],
+    "ayurvedic": ["Punarnava"],
+    "advice": "Nephrologist care required."
+  },
+  "Anemia": {
+    "symptoms": ["fatigue", "pale skin", "weakness"],
+    "medicines": ["Iron supplements", "Folic acid"],
+    "ayurvedic": ["Beetroot", "Dates"],
+    "advice": "Iron rich diet essential."
+  },
+  "Vitamin D Deficiency": {
+    "symptoms": ["bone pain", "muscle weakness"],
+    "medicines": ["Vitamin D3"],
+    "ayurvedic": ["Sun exposure"],
+    "advice": "Regular sunlight and supplementation."
+  },
+  "Vitamin B12 Deficiency": {
+    "symptoms": ["tingling", "fatigue", "memory issues"],
+    "medicines": ["Cyanocobalamin"],
+    "ayurvedic": ["Milk", "Curd"],
+    "advice": "Dietary correction advised."
+  },
+  "Pneumonia": {
+    "symptoms": ["cough", "fever", "breathing difficulty"],
+    "medicines": ["Amoxicillin", "Azithromycin"],
+    "ayurvedic": ["Tulsi"],
+    "advice": "Hospital care if severe."
+  },
+  "Rabies": {
+    "symptoms": ["hydrophobia", "fever", "agitation"],
+    "medicines": ["Rabies vaccine", "RIG"],
+    "ayurvedic": [],
+    "advice": "Immediate vaccination after animal bite mandatory."
+  },
+  "Polio": {
+    "symptoms": ["paralysis", "muscle weakness", "fever"],
+    "medicines": ["Oral Polio Vaccine"],
+    "ayurvedic": [],
+    "advice": "Routine immunization essential."
+  },
+  "Cholera": {
+    "symptoms": ["severe diarrhea", "dehydration", "vomiting"],
+    "medicines": ["ORS", "Doxycycline"],
+    "ayurvedic": ["Ginger water"],
+    "advice": "Immediate rehydration and medical care required."
+  },
+  "Japanese Encephalitis": {
+    "symptoms": ["fever", "headache", "confusion", "seizures"],
+    "medicines": ["Supportive care"],
+    "ayurvedic": ["Giloy"],
+    "advice": "Vaccination and hospitalization recommended."
+  },
+  "Kala-azar": {
+    "symptoms": ["fever", "weight loss", "enlarged spleen", "anemia"],
+    "medicines": ["Amphotericin B", "Miltefosine"],
+    "ayurvedic": ["Neem"],
+    "advice": "Treatment under government program necessary."
+  }
+}
+ 

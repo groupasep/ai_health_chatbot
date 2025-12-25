@@ -1,0 +1,24 @@
+
+==============================
+AI HEALTH ASSESSMENT REPORT
+==============================
+
+Symptoms:
+fever
+
+Possible Diseases:
+Flu, Dengue, Typhoid
+
+Nearby Hospitals:
+Hospital, Pedrafita do Cebreiro, Os Ancares, Lugo, Galicia, España
+Ninewells Hospital, James Arrott Drive, Ninewells, Dundee, Dundee City, Alba / Scotland, DD1 9SY, United Kingdom
+Hospital, San José, Área Metropolitana de San José, San José, 10103, Costa Rica
+Hospital, Valladolid, Castilla y León, España
+Hospital, The Municipal District of Cappamore — Kilmallock, County Limerick, Munster, Éire / Ireland
+
+Government Vaccination Schemes:
+Universal Immunization Programme (UIP), Pulse Polio Immunization, Mission Indradhanush, COVID-19 Vaccination Programme, Hepatitis-B Vaccination Programme
+
+Note:
+This is an AI-based assessment.
+Consult a qualified doctor.

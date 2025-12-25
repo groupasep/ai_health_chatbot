@@ -1,0 +1,16 @@
+{
+  "type": "service_account",
+  "project_id": "ai-health-chatbot-9fefe",
+  "private_key_id": "def3bdfeb1a452a0e707e16f318e9a7c35741083",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCiBwiPcoatpxYr\nuapMjllBV4jtjKtFv7WsinRg1DijgZvRytzwwOHsVZoSEjY5XrIS9MkcVa0l04ru\nehjlzrqODwItg0rSMqG51Fp5pBxl7LTI1cKypQkKKchd1T4Tqa4yeP6r5Dka1yR0\nsUbfWUle4fP8fdj39y9GMWK1btQKuEkzP1J3BWz5EyiLJo7hlH9hxDngIz7u7KfS\nd1w0yNv0WoL1uR6H+I0cpbnFvoMGPKB8q0cYJU+hSBUfjl6tLK/+N7byzPm0Sd/I\no0s5fdCkpk1dWzEPQ9Rys7p96goUQSspmrJLth3bCkadWCGZM+sWwbGb4LdR2CMh\nue4HLp5zAgMBAAECggEAE3Djmo6j0T88nkd7Qw9Lb1co81PPEyHjEw5T03BzUU8S\nWrRMGUkTco982pE711tg43xiixdOnLzKrT2SMjTBVp0/ZiWcOydfF1R+/Jxv2dzy\nfiyD3XqG4KTNyVB2T9aqs5yn9gj+vxU0ZxoERnVIo+1ZoKCbAXmzvujbDqj7IUP1\nfkjve6t6Q8uzQUFnObRmVby/0ooNIkw8TP7qkIKrdhubnEdvdJdRL5xA384cQZ6e\nleklkh8hvtGYXKFOxLtRWuDmmlD0u9xTsFhU0rVH5ZSioAdTJvzE+R6GeMAjH8QK\nKah6A5LPaFCq3R0k7WZGf2tqnIJsRxGGFByBOBU4GQKBgQDUJZEvAmq/0N4GkWZx\nM4GHHjS4hnYEqrRTqvuPLCWVjldW1tZG3JdyLtC88oVONPezNBtMQwfOq8SiaLer\nx5MqBNy2TeudrfIOVfXrciD615gZ5MV51e8NPZ0IkwQCM+hLmdl+wu6QPRSNFqpF\nNQMfAA8pgAmnz5S6i37aV/1nCQKBgQDDhT4XEJAAFU9rbBSEQj8McZ+zHkRcW2Mz\nei8Ie4CONPLz3lO8ups9gVvuONiMDwPG1Z4kXVIeI3RWI7LbyQeKsC3AQi+8MxrX\nEw+nVZxEHqecr1xtr+7t/A0vkp7vBf4DZhAYCiDN/cz98tQDu7WcUswvM8A/Ae+j\ndYKCVmpcmwKBgQDH2+Br5h4FOVOB4ocdDEXxsj4+vMYAXYVm8UTuu8tomuGjOOBD\nf9vZQUt7RgraA8J7fBJfhSKczGuCCZ9HYMw+oLgBs2TOdqn8YXU9a5awWl27vy9f\nOXFtCueexUnYfWhRmM4ywpgXIMP0qy6b5nZbRSYDldEC2+ek2ngWYSCkaQKBgENn\nLsWCxzHQJuXwh44kzFl83kJAn+567tLzPz2cXfAoXs0lixaX+iaU7t1MKZL3JiUo\nxXDh3wpWzKdZfTJ5tijgnZUW/B/UOl+EybO1Nr7hFoVUivehXCwc5WrOEA50sWH4\nkHnJHBAHe+DcEq0KzAwNGyj2nULbZwKh4xENu3MbAoGAVkKBWg9UuQsn30+ptDOq\n6IYqq6nL3DoloOdAcdpWLUtuBv2MrkJcqRWId6BawVzYf5kED8rEzbEU3egAZu8i\nmiHDYug2CkJkCYIHUokg3DfNO2kw1OQFNQCO3uAyx9MGwufBHBfujuZ14ROIj5A+\nR2FCbpxZAzV0KXCP3t874aI=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@ai-health-chatbot-9fefe.iam.gserviceaccount.com",
+  "client_id": "107596324980485526746",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40ai-health-chatbot-9fefe.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com",
+  "anonymous": [
+    "\u26a0\ufe0f Health Alert:\nIf symptoms increase, visit a nearby hospital.\n\n\ud83c\udfdb Schemes:\n- Pradhan Mantri Jan Arogya Yojana (PM-JAY): Provides health insurance coverage of up to INR 5 lakh per family per year for secondary and tertiary care hospitalization.\n- Ayushman Bharat Health and Wellness Centres: Provides comprehensive primary healthcare services including maternal and child care, and free essential medicines."
+  ]
+}

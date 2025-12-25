@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Ayushman Bharat – PM-JAY",
+    "benefit": "Health insurance coverage up to ₹5 lakh per family per year for secondary and tertiary care hospitalization.",
+    "validity": "Ongoing"
+  },
+  {
+    "name": "National Immunization Programme (UIP)",
+    "benefit": "Free vaccination for children and pregnant women against diseases like TB, Polio, Measles, Hepatitis-B.",
+    "validity": "Ongoing"
+  },
+  {
+    "name": "Mission Indradhanush",
+    "benefit": "Full immunization for children and pregnant women who are unvaccinated or partially vaccinated.",
+    "validity": "Ongoing"
+  },
+  {
+    "name": "Janani Suraksha Yojana (JSY)",
+    "benefit": "Cash assistance to pregnant women for institutional deliveries to reduce maternal mortality.",
+    "validity": "Ongoing"
+  },
+  {
+    "name": "Pradhan Mantri Jan Arogya Yojana – SEHAT",
+    "benefit": "Free health cover for eligible citizens including OPD and IPD services.",
+    "validity": "Ongoing"
+  },
+  {
+    "name": "National Tuberculosis Elimination Programme (NTEP)",
+    "benefit": "Free diagnosis, medicines, and nutritional support for TB patients.",
+    "validity": "Ongoing"
+  },
+  {
+    "name": "Free COVID-19 Vaccination Programme",
+    "benefit": "Free COVID vaccination and booster doses for eligible age groups.",
+    "validity": "As per government guidelines"
+  }
+]
